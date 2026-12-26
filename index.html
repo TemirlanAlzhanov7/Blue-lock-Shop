@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLUE LOCK SHOP | Unlock Your Ego</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#" class="logo">BLUE<span>LOCK</span></a>
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#custom">Свой дизайн</a>
+        <a href="#cart">Корзина</a>
+    </nav>
+    <a href="#cart" class="cart-button">🛒 <span id="cartCount">0</span></a>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="hero-label">WELCOME TO THE ANIME WORLD</p>
+        <h1>UNLOCK<br><span>YOUR EGO!</span></h1>
+        <p>Твой мир аниме начинается здесь.</p>
+        <a href="#catalog" class="main-button">Смотреть каталог</a>
+    </div>
+</section>
+
+<section class="features">
+    <div>⚡ Уникальный дизайн</div>
+    <div>🎌 Любимые аниме</div>
+    <div>💙 Качество и стиль</div>
+</section>
+
+<section class="catalog section" id="catalog">
+    <div class="section-heading">
+        <p>OUR COLLECTION</p>
+        <h2>Каталог товаров</h2>
+    </div>
+
+    <div class="catalog-controls">
+        <input id="searchInput" type="text" placeholder="Найти товар...">
+        <div class="filters" id="categoryFilters">
+            <button class="filter active" data-category="Все">Все</button>
+            <button class="filter" data-category="Постеры">Постеры</button>
+            <button class="filter" data-category="Картины">Картины</button>
+            <button class="filter" data-category="Стикеры">Стикеры</button>
+            <button class="filter" data-category="Аксессуары">Аксессуары</button>
+            <button class="filter" data-category="Коллажи">Коллажи</button>
+        </div>
+    </div>
+
+    <div class="products-grid" id="productsGrid"></div>
+</section>
+
+<section class="custom-section section" id="custom">
+    <div class="section-heading">
+        <p>CREATE YOUR OWN STYLE</p>
+        <h2>Свой дизайн</h2>
+        <p>Создай уникальный аниме-товар со своим изображением.</p>
+    </div>
+
+    <div class="custom-box">
+        <div class="custom-form">
+            <label for="customType">Тип товара</label>
+            <select id="customType">
+                <option value="2500">Постер — 2500 ₸</option>
+                <option value="4500">Холст — 4500 ₸</option>
+                <option value="1500">Набор стикеров — 1500 ₸</option>
+                <option value="3000">Коллаж — 3000 ₸</option>
+            </select>
+
+            <label for="customSize">Размер</label>
+            <select id="customSize">
+                <option value="1">Стандартный</option>
+                <option value="1.5">Большой (+50%)</option>
+                <option value="2">Очень большой (+100%)</option>
+            </select>
+
+            <label for="customImage">Загрузи изображение</label>
+            <input type="file" id="customImage" accept="image/*">
+
+            <p class="price-text">Примерная стоимость:</p>
+            <h3 id="customPrice">2 500 ₸</h3>
+
+            <button class="main-button" id="customOrderButton">
+                Добавить в корзину
+            </button>
+        </div>
+
+        <div class="preview-box">
+            <p>ПРЕДПРОСМОТР</p>
+            <img id="customPreview"
+                 src="https://placehold.co/500x400/101d3b/ffffff?text=YOUR+DESIGN"
+                 alt="Предпросмотр дизайна">
+        </div>
+    </div>
+</section>
+
+<section class="cart-section section" id="cart">
+    <div class="section-heading">
+        <p>YOUR SELECTION</p>
+        <h2>Корзина</h2>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+        <p class="empty-cart">Корзина пока пустая.</p>
+    </div>
+
+    <div class="cart-total">
+        <span>Итого:</span>
+        <strong id="cartTotal">0 ₸</strong>
+    </div>
+
+    <button class="main-button" id="checkoutButton">
+        Оформить заказ
+    </button>
+</section>
+
+<footer>
+    <h2>BLUE LOCK SHOP</h2>
+    <p>UNLOCK YOUR EGO!</p>
+    <p>© 2026 BLUE LOCK SHOP. Все права защищены.</p>
+</footer>
+
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
